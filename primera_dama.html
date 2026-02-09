@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Para Ti ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(-45deg, #020617, #1e1b4b, #3b0764, #020617);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      color: white;
+      overflow: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 35px;
+      border-radius: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.7);
+      text-align: center;
+      max-width: 700px;
+      width: 90%;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .photos {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .photos img {
+      width: 160px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      transition: 0.4s;
+    }
+
+    .photos img:hover {
+      transform: scale(1.05);
+    }
+
+    .heartContainer {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* ❤️ CORAZÓN PRO ROMÁNTICO */
+    .heart {
+      width: 140px;
+      height: 140px;
+      position: relative;
+      transform: rotate(-45deg);
+      animation: beat 1.4s infinite;
+      background: linear-gradient(145deg,#ff4d6d,#c1121f);
+      box-shadow:
+        0 0 25px rgba(255, 70, 100, 0.7),
+        0 0 60px rgba(255, 40, 90, 0.4),
+        inset 0 0 20px rgba(255,255,255,0.2);
+      border-radius: 20px;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      background: linear-gradient(145deg,#ff4d6d,#c1121f);
+      border-radius: 50%;
+      box-shadow:
+        inset 0 0 20px rgba(255,255,255,0.25);
+    }
+
+    .heart::before {
+      top: -70px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 70px;
+      top: 0;
+    }
+
+    @keyframes beat {
+      0% { transform: rotate(-45deg) scale(1); }
+      20% { transform: rotate(-45deg) scale(1.08); }
+      40% { transform: rotate(-45deg) scale(0.96); }
+      60% { transform: rotate(-45deg) scale(1.12); }
+      80% { transform: rotate(-45deg) scale(0.98); }
+      100% { transform: rotate(-45deg) scale(1); }
+    }
+
+    .drawLine {
+      width: 0;
+      height: 3px;
+      background: linear-gradient(90deg,#ff6b6b,#f43f5e);
+      margin: 20px auto;
+      animation: draw 2s forwards;
+    }
+
+    @keyframes draw {
+      to { width: 220px; }
+    }
+
+    .message {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 10px;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Para ti, mi primera dama ❤️</h1>
+
+    <div class="photos">
+      <img src="foto1.jpg" alt="Foto 1">
+      <img src="foto2.jpg" alt="Foto 2">
+    </div>
+
+    <div class="drawLine"></div>
+
+    <div class="heartContainer">
+      <div class="heart"></div>
+    </div>
+
+    <div class="message">
+      mi tóxica de ojos bonitos ❤️
+    </div>
+  </div>
+</body>
+</html>
